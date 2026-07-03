@@ -1,0 +1,91 @@
+[
+  {
+    "_id": "p1",
+    "title": "E-Commerce Platform",
+    "description": "A full-stack e-commerce platform with cart, checkout, and payment integration.",
+    "techStack": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Stripe"
+    ],
+    "githubUrl": "https://github.com/alice/ecommerce",
+    "liveUrl": "https://ecommerce-demo.vercel.app",
+    "ownerId": "u2",
+    "ownerName": "Alice Johnson",
+    "likes": [
+      "u3",
+      "u4"
+    ],
+    "createdAt": "2024-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "p2",
+    "title": "REST API Boilerplate",
+    "description": "Production-ready Node.js REST API with JWT auth, rate limiting, and logging.",
+    "techStack": [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "JWT"
+    ],
+    "githubUrl": "https://github.com/bob/api-boilerplate",
+    "liveUrl": "",
+    "ownerId": "u3",
+    "ownerName": "Bob Smith",
+    "likes": [
+      "u2"
+    ],
+    "createdAt": "2024-02-10T00:00:00.000Z"
+  },
+  {
+    "_id": "p3",
+    "title": "Task Management App",
+    "description": "Kanban-style task manager with real-time updates using WebSockets.",
+    "techStack": [
+      "Vue.js",
+      "Node.js",
+      "Socket.io",
+      "MongoDB"
+    ],
+    "githubUrl": "https://github.com/carol/taskmanager",
+    "liveUrl": "https://taskmanager-demo.netlify.app",
+    "ownerId": "u4",
+    "ownerName": "Carol White",
+    "likes": [
+      "u2",
+      "u3"
+    ],
+    "createdAt": "2024-02-20T00:00:00.000Z"
+  },
+  {
+    "_id": "p4",
+    "title": "Weather Dashboard",
+    "description": "Real-time weather dashboard using OpenWeather API with charts and forecasts.",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Chart.js"
+    ],
+    "githubUrl": "https://github.com/alice/weather",
+    "liveUrl": "https://weather-alice.vercel.app",
+    "ownerId": "u2",
+    "ownerName": "Alice Johnson",
+    "likes": [],
+    "createdAt": "2024-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "5b5a51a4-31af-440c-8ff9-5cb0d5d78c90",
+    "title": "1234567",
+    "description": "12345678",
+    "techStack": [
+      "12345678"
+    ],
+    "githubUrl": "1234567",
+    "liveUrl": "234567",
+    "ownerId": "u2",
+    "ownerName": "Alice Johnson",
+    "likes": [],
+    "createdAt": "2026-07-03T04:02:53.758Z"
+  }
+]
