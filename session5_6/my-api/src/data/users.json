@@ -1,0 +1,73 @@
+[
+  {
+    "_id": "u1",
+    "name": "Admin User",
+    "email": "admin@devhub.com",
+    "password": "$2a$10$QJ2wN6P2K4bOGjQlAuYAtemF0dRS73EroW663Aj8wo/04QxriCjFy",
+    "role": "admin",
+    "avatar": "",
+    "skills": [
+      "Management",
+      "DevOps"
+    ],
+    "bio": "Platform administrator",
+    "github": "",
+    "linkedin": "",
+    "isBlocked": false,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "u2",
+    "name": "Alice Johnson",
+    "email": "alice@devhub.com",
+    "password": "$2a$10$O8SRadk1s9Utkomfghb71Ou76Z7s68IH7Sw.yaljkEnWzpJnGFXi.",
+    "role": "developer",
+    "avatar": "",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Node.js"
+    ],
+    "bio": "Frontend developer who loves building UIs",
+    "github": "https://github.com/alice",
+    "linkedin": "",
+    "isBlocked": false,
+    "createdAt": "2024-01-10T00:00:00.000Z"
+  },
+  {
+    "_id": "u3",
+    "name": "Bob Smith",
+    "email": "bob@devhub.com",
+    "password": "$2a$10$O8SRadk1s9Utkomfghb71Ou76Z7s68IH7Sw.yaljkEnWzpJnGFXi.",
+    "role": "developer",
+    "avatar": "",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL"
+    ],
+    "bio": "Backend engineer focused on scalable APIs",
+    "github": "https://github.com/bob",
+    "linkedin": "",
+    "isBlocked": false,
+    "createdAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "_id": "u4",
+    "name": "Carol White",
+    "email": "carol@devhub.com",
+    "password": "$2a$10$O8SRadk1s9Utkomfghb71Ou76Z7s68IH7Sw.yaljkEnWzpJnGFXi.",
+    "role": "developer",
+    "avatar": "",
+    "skills": [
+      "Vue.js",
+      "Node.js",
+      "MongoDB"
+    ],
+    "bio": "Full stack developer with 5 years of experience",
+    "github": "https://github.com/carol",
+    "linkedin": "",
+    "isBlocked": false,
+    "createdAt": "2024-01-20T00:00:00.000Z"
+  }
+]

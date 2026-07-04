@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "c1",
+    "projectId": "p1",
+    "userId": "u3",
+    "userName": "Bob Smith",
+    "message": "Great work! The checkout flow is very smooth.",
+    "createdAt": "2024-02-05T00:00:00.000Z"
+  },
+  {
+    "_id": "c2",
+    "projectId": "p1",
+    "userId": "u4",
+    "userName": "Carol White",
+    "message": "Impressive UI. Did you use Tailwind or custom CSS?",
+    "createdAt": "2024-02-06T00:00:00.000Z"
+  },
+  {
+    "_id": "c3",
+    "projectId": "p2",
+    "userId": "u2",
+    "userName": "Alice Johnson",
+    "message": "This boilerplate saved me hours of setup. Thanks!",
+    "createdAt": "2024-02-12T00:00:00.000Z"
+  },
+  {
+    "_id": "c4",
+    "projectId": "p3",
+    "userId": "u2",
+    "userName": "Alice Johnson",
+    "message": "The real-time updates work perfectly. Love the drag and drop!",
+    "createdAt": "2024-02-22T00:00:00.000Z"
+  }
+]
