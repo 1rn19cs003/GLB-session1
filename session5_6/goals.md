@@ -1,0 +1,6 @@
+- Authtication
+- overview of FE and BE
+- integration of BE and FE
+- connection of DB(MongoDB)
+- deployment of FE and BE
+- Q&A
