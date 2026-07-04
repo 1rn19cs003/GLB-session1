@@ -15,6 +15,8 @@ mongoose.connect(process.env.MONGO_URI||'')
   .then(() => console.log('Connected to MongoDB'))
   .catch((err) => console.error('Error connecting to MongoDB:', err));
 
+console.log("my envs are populated ",process.env.MONGO_URI,process.env.PORT,process.env.JWT_SECRET,process.env.JWT_EXPIRES_IN,process.env.DEV_HUB_URI);
+
 app.use(cors({ origin: process.env.DEV_HUB_URI || 'http://localhost:5173', credentials: true }));
 app.use(express.json());
 
